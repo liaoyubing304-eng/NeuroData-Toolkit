@@ -2,7 +2,7 @@
 
 ![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857)
 
-[简体中文](README.md) · [Windows beta](../../releases/tag/v1.0.0-beta) · [Build and test](CONTRIBUTING.md)
+[简体中文](README.md) · [Windows beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [Build and test](CONTRIBUTING.md)
 
 An offline, portable toolkit for clinical data extraction, laboratory data processing, medical OCR, and neurology learning. The interface and extraction rules target Simplified Chinese.
 

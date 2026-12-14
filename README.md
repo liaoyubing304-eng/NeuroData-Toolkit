@@ -4,7 +4,7 @@
 
 **在 Windows 上离线整理中文病历、核对检验结果，建立自己的神经内科学习卡片。**
 
-[下载 Windows 测试版](../../releases/tag/v1.0.0-beta) · [中文操作手册](docs/使用说明.txt) · [更新日志](CHANGELOG.md) · [English](README_EN.md)
+[下载 Windows 测试版](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [中文操作手册](docs/使用说明.txt) · [更新日志](CHANGELOG.md) · [English](README_EN.md)
 
 > [!WARNING]
 > **Beta 预发布版**仅完成部分虚构数据测试，尚未在真实医院环境充分验证。OCR 和自动提取结果必须逐项人工核对。仅供学习和科研数据整理，禁止用于临床诊断、治疗决策或医嘱执行。
@@ -23,7 +23,7 @@
 
 建议使用 Windows 10 或 11、.NET Framework 4.8 和新版 Edge 或 Chrome。图片识别还需 Windows 简体中文 OCR 组件。请在获准的设备上运行，两个 EXE 均未签名。
 
-1. 在 [Release 附件](../../releases/tag/v1.0.0-beta) 中选择名称含 **Windows** 的 ZIP。完整解压，阅读 `00_先读我.txt`。GitHub 的 Source code 供开发者构建。
+1. 在 [Release 附件](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) 中选择名称含 **Windows** 的 ZIP。完整解压，阅读 `00_先读我.txt`。GitHub 的 Source code 供开发者构建。
 2. 双击 **NeuroData.html**，依次点「载入虚构示例」「提取并核对」。切换「病历变量」和「检验结果」，对照左侧原文检查否定词、单位和采样时间。
 3. 示例中白细胞有两次检测。先按研究方案确定时间点，再手选进入分析宽表的结果。勾选页底确认框，点「确认本次就诊」，再点「导出 Excel」。待核对的就诊不会导出。
 4. 想继续编辑时，先点「加密保存」并确认下载完成。刷新或关闭会丢失内存记录，尚未提取的输入草稿不会保存。Excel 无法恢复项目。
