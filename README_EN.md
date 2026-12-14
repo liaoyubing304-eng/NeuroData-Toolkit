@@ -25,13 +25,7 @@ Batch import accepts single-sheet XLSX, CSV and TSV templates grouped by study I
 
 [Sample input](docs/entry.png) · [History review](docs/review.png)
 
-```mermaid
-flowchart LR
-    A[Import] --> B[Extract by visit] --> C[Check against source]
-    C --> D[Correct or complete] --> C
-    C --> E[Confirm visit] --> F[Export Excel]
-    B --> G[Encrypted backup]
-```
+![Research data review workflow](docs/workflow-en.svg)
 
 ## Privacy and limitations
 

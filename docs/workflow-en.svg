@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 252" role="img">
+<title>Research data review workflow</title>
+<rect width="980" height="252" rx="18" fill="#f1f7fa"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="24">
+<rect x="20" y="26" width="160" height="64" rx="10" fill="#163c52"/><text x="100" y="66" fill="white">Import</text>
+<path d="M185 58h23m-9 -8 9 8-9 8" fill="none" stroke="#41637a" stroke-width="3"/>
+<rect x="215" y="26" width="160" height="64" rx="10" fill="#163c52"/><text x="295" y="66" fill="white">Extract</text>
+<path d="M380 58h23m-9 -8 9 8-9 8" fill="none" stroke="#41637a" stroke-width="3"/>
+<rect x="410" y="26" width="160" height="64" rx="10" fill="#006e64"/><text x="490" y="66" fill="white">Review</text>
+<path d="M575 58h23m-9 -8 9 8-9 8" fill="none" stroke="#41637a" stroke-width="3"/>
+<rect x="605" y="26" width="160" height="64" rx="10" fill="#006e64"/><text x="685" y="66" fill="white">Confirm</text>
+<path d="M770 58h23m-9 -8 9 8-9 8" fill="none" stroke="#41637a" stroke-width="3"/>
+<rect x="800" y="26" width="160" height="64" rx="10" fill="#163c52"/><text x="880" y="66" fill="white">Export Excel</text>
+<path d="M455 90v16h-120v48h310v-48h-120v-12m-8 8 8-9 8 9" fill="none" stroke="#00796b" stroke-width="3"/>
+<text x="490" y="138" fill="#006e64">Correct and review again</text>
+<path d="M295 90v86h195v12m-8 -8 8 8 8-8" fill="none" stroke="#41637a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="490" y="226" fill="#163c52">Save an encrypted backup after extraction to resume later</text></g></svg>
