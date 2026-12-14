@@ -37,7 +37,7 @@ flowchart LR
 
 Follow local hospital information security and patient privacy rules. Use only authorized devices, locations and de-identified material. The toolkit has no direct hospital connection. Never post real case material in a public issue.
 
-Save an encrypted project (.ndx) before closing or refreshing. Unprocessed drafts are excluded. Excel cannot restore a project. Cards use a separate encrypted library (.ncard). Keep passwords safe. Text, spreadsheets and clipboard contents are plaintext. Check download folders, history and cloud sync settings.
+Save an encrypted project (.ndx) before closing or refreshing. Unprocessed drafts are excluded. Excel cannot restore a project. Cards use a separate encrypted library (.ncard). Keep passwords safe. Excluded items can still appear in the review log. Text, spreadsheets and clipboard contents are plaintext. Check download folders, history and cloud sync settings.
 
 Rules may miss negation or confuse family history with personal history. Missing results do not imply negative findings. Units are kept separate. OCR may omit columns or misread decimal points. Scanned PDFs require separate transcription.
 
