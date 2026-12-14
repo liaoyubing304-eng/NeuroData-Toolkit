@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  如果你的论文研究使用了 NeuroData Toolkit 或我开发的 Skill，请在论文致谢中注明作者廖雨冰和所用工具的名称，或在参考文献中引用所用工具的对应版本。
+  If you use NeuroData Toolkit or a Skill developed by Yubing Liao in your research, please acknowledge Yubing Liao and name the tool in your paper, or cite the version of the tool you used.
+title: "NeuroData Toolkit"
+type: software
+authors:
+  - family-names: "Liao"
+    given-names: "Yubing"
+    affiliation: "Southern Medical University"
+    orcid: "https://orcid.org/0009-0003-1714-3024"
+    email: "liaoyubing304@gmail.com"
+version: "1.0.0-beta"
+date-released: 2026-12-14
+repository-code: "https://github.com/liaoyubing304-eng/NeuroData-Toolkit"
+url: "https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta"

@@ -1,10 +1,10 @@
 # NeuroData Toolkit
 
-![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857)
+![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers)
 
 **在 Windows 上离线整理中文病历、核对检验结果，建立自己的神经内科学习卡片。**
 
-[下载 Windows 测试版](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [中文操作手册](docs/使用说明.txt) · [更新日志](CHANGELOG.md) · [English](README_EN.md)
+[下载 Windows 测试版](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [中文操作手册](docs/使用说明.txt) · [更新日志](CHANGELOG.md) · [讨论区](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions) · [如何引用](#作者与引用) · [English](README_EN.md)
 
 > [!WARNING]
 > **Beta 预发布版**仅完成部分虚构数据测试，尚未在真实医院环境充分验证。OCR 和自动提取结果必须逐项人工核对。仅供学习和科研数据整理，禁止用于临床诊断、治疗决策或医嘱执行。
@@ -51,6 +51,30 @@
 - 科研项目 `.ndx` 和学习库 `.ncard` 分开加密，妥善保管密码。未勾选纳入的条目仍可出现在核对记录中。Excel、文本和剪贴板是明文，检查下载路径、云同步及剪贴板历史。
 - OCR 可能漏列、错行或误读小数点。扫描 PDF 无法直接提取文字。规则可能误判否定句和家族史，未提取不代表阴性。不同检验单位分列，不自动换算。
 - 修改原文后重新提取会替换人工修改。请保留获准的备份，演示数据与研究数据分开使用。
+
+## 作者与引用
+
+**廖雨冰（Yubing Liao）** · 南方医科大学（Southern Medical University）
+
+[ORCID 0009-0003-1714-3024](https://orcid.org/0009-0003-1714-3024) · [学术联系邮箱](mailto:liaoyubing304@gmail.com)
+
+> 如果你的论文研究使用了 NeuroData Toolkit 或我开发的 Skill，请在论文致谢中注明作者廖雨冰和所用工具的名称，或在参考文献中引用所用工具的对应版本。
+
+**英文致谢示例**（使用本工具包时）
+
+> We thank Yubing Liao (Southern Medical University) for developing NeuroData Toolkit, which we used in this study.
+
+**软件引用示例**（v1.0.0-beta）
+
+Liao, Y. (2026). *NeuroData Toolkit* (Version 1.0.0-beta) [Computer software]. GitHub. [https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta)
+
+可在仓库主页点击 **Cite this repository** 复制 APA 或 BibTeX 格式。[查看引用信息](CITATION.cff)。如仅使用独立 Skill，请写明该 Skill 的实际名称和版本。
+
+## 交流与反馈
+
+[使用交流](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/general) · [提问](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/q-a) · [功能建议](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/ideas) · [报告 Bug](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/issues/new/choose)
+
+讨论区和 Issues 均为公开页面。请只用完全虚构的示例，勿上传患者资料、医院截图或内部文件。下载徽章统计发行附件下载次数，包含测试下载，不能代表用户人数。
 
 ## Roadmap
 

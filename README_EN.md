@@ -1,8 +1,8 @@
 # NeuroData Toolkit
 
-![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857)
+![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers)
 
-[简体中文](README.md) · [Windows beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [Build and test](CONTRIBUTING.md)
+[简体中文](README.md) · [Windows beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [Discussions](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions) · [How to cite](#author-and-citation) · [Build and test](CONTRIBUTING.md)
 
 An offline, portable toolkit for clinical data extraction, laboratory data processing, medical OCR, and neurology learning. The interface and extraction rules target Simplified Chinese.
 
@@ -34,6 +34,30 @@ Follow local hospital information security and patient privacy rules. Use only a
 Save an encrypted project (.ndx) before closing or refreshing. Unprocessed drafts are excluded. Excel cannot restore a project. Cards use a separate encrypted library (.ncard). Keep passwords safe. Excluded items can still appear in the review log. Text, spreadsheets and clipboard contents are plaintext. Check download folders, history and cloud sync settings.
 
 Rules may miss negation or confuse family history with personal history. Missing results do not imply negative findings. Units are kept separate. OCR may omit columns or misread decimal points. Scanned PDFs require separate transcription.
+
+## Author and citation
+
+**Yubing Liao (廖雨冰)** · Southern Medical University
+
+[ORCID 0009-0003-1714-3024](https://orcid.org/0009-0003-1714-3024) · [Academic contact](mailto:liaoyubing304@gmail.com)
+
+> If you use NeuroData Toolkit or a Skill developed by Yubing Liao in your research, please acknowledge Yubing Liao and name the tool in your paper, or cite the version of the tool you used.
+
+**Sample acknowledgment for the toolkit**
+
+> We thank Yubing Liao (Southern Medical University) for developing NeuroData Toolkit, which we used in this study.
+
+**Software citation for v1.0.0-beta**
+
+Liao, Y. (2026). *NeuroData Toolkit* (Version 1.0.0-beta) [Computer software]. GitHub. [https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta)
+
+Select **Cite this repository** on GitHub for APA and BibTeX formats. See [citation metadata](CITATION.cff). If you used a separate Skill, identify that Skill by its own name and version.
+
+## Community
+
+[General discussion](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/general) · [Q&A](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/q-a) · [Ideas](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions/categories/ideas) · [Bug reports](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/issues/new/choose)
+
+Use only fictional examples in public discussions and issues. Never share patient information, hospital screenshots or internal files. The download badge counts asset downloads, including test downloads. It does not measure unique users.
 
 ## Roadmap
 
