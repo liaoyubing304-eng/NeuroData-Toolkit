@@ -1,6 +1,6 @@
 # NeuroData Toolkit
 
-![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers)
+![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196203.svg)](https://doi.org/10.5281/zenodo.25196203)
 
 **在 Windows 上离线整理中文病历、核对检验结果，建立自己的神经内科学习卡片。**
 
@@ -66,7 +66,9 @@
 
 **软件引用示例**（v1.0.0-beta）
 
-Liao, Y. (2026). *NeuroData Toolkit* (Version 1.0.0-beta) [Computer software]. GitHub. [https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta)
+Liao, Y. (2026). *NeuroData Toolkit* (1.0.0-beta) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25196203](https://doi.org/10.5281/zenodo.25196203)
+
+论文使用本次 Beta 时，请引用上方版本 DOI。仅在泛指整个项目时使用[跨版本 DOI](https://doi.org/10.5281/zenodo.25196202)。
 
 可在仓库主页点击 **Cite this repository** 复制 APA 或 BibTeX 格式。[查看引用信息](CITATION.cff)。如仅使用独立 Skill，请写明该 Skill 的实际名称和版本。
 

@@ -11,6 +11,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-1714-3024"
     email: "liaoyubing304@gmail.com"
 version: "1.0.0-beta"
+doi: "10.5281/zenodo.25196203"
 date-released: 2026-12-14
 repository-code: "https://github.com/liaoyubing304-eng/NeuroData-Toolkit"
 url: "https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta"

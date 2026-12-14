@@ -1,6 +1,6 @@
 # NeuroData Toolkit
 
-![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers)
+![Beta](https://img.shields.io/badge/v1.0.0-beta-b45309) ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-155e75) ![Offline](https://img.shields.io/badge/Offline-local%20processing-047857) [![Downloads](https://img.shields.io/github/downloads/liaoyubing304-eng/NeuroData-Toolkit/total)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases) [![Stars](https://img.shields.io/github/stars/liaoyubing304-eng/NeuroData-Toolkit?style=flat)](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/stargazers) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196203.svg)](https://doi.org/10.5281/zenodo.25196203)
 
 [简体中文](README.md) · [Windows beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta) · [Discussions](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/discussions) · [How to cite](#author-and-citation) · [Build and test](CONTRIBUTING.md)
 
@@ -49,7 +49,9 @@ Rules may miss negation or confuse family history with personal history. Missing
 
 **Software citation for v1.0.0-beta**
 
-Liao, Y. (2026). *NeuroData Toolkit* (Version 1.0.0-beta) [Computer software]. GitHub. [https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta](https://github.com/liaoyubing304-eng/NeuroData-Toolkit/releases/tag/v1.0.0-beta)
+Liao, Y. (2026). *NeuroData Toolkit* (1.0.0-beta) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25196203](https://doi.org/10.5281/zenodo.25196203)
+
+Cite the version DOI above for this beta. Use the [all-versions DOI](https://doi.org/10.5281/zenodo.25196202) when referring to the project as a whole.
 
 Select **Cite this repository** on GitHub for APA and BibTeX formats. See [citation metadata](CITATION.cff). If you used a separate Skill, identify that Skill by its own name and version.
 
